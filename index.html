@@ -729,6 +729,29 @@ h1 {
   max-width: 64ch;
 }
 .sec-head { margin-bottom: 16px; }
+.price-asof {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink-2);
+  font-size: .8rem;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: .01em;
+}
+.price-asof::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--amber);
+  flex: none;
+}
 
 .tabs {
   position: relative;
@@ -1382,6 +1405,7 @@ h1 {
     <div class="wrap">
       <header class="sec-head">
         <h2 class="sec-title" id="prices-title">나에게 맞는 왁싱 찾기</h2>
+        <p class="price-asof">2026년 12월 기준</p>
         <p class="sec-desc">처음 방문이면 ‘첫방문 · 60일내 재방’ 요금을, 원하는 부위만 보려면 탭을 눌러 확인하세요.</p>
       </header>
 
